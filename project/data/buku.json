@@ -1,0 +1,29 @@
+{
+  "id_berikut": 4,
+  "buku": [
+    {
+      "id": 1,
+      "judul": "Laskar Pelangi",
+      "penulis": "Andrea Hirata",
+      "tahun": 2005,
+      "stok": 2,
+      "dipinjam": 0
+    },
+    {
+      "id": 2,
+      "judul": "Bumi Manusia",
+      "penulis": "Pramoedya Ananta Toer",
+      "tahun": 1980,
+      "stok": 1,
+      "dipinjam": 0
+    },
+    {
+      "id": 3,
+      "judul": "Laut Bercerita",
+      "penulis": "Leila S. Chudori",
+      "tahun": 2017,
+      "stok": 3,
+      "dipinjam": 1
+    }
+  ]
+}
